@@ -14,6 +14,16 @@ disp('Enjoy ;)')
 pause (10)
 
 ```
+disp('You live in the heart of California....')
+pause(2)
+disp("Which is known for it's traffic and potential accidents..")
+pause(2)
+disp("You have a fear of getting into a car crash..")
+pause(2)
+disp('This program will inform you on which factors increase your likeihood of getting into an accident.')
+pause(2)
+disp('Enjoy ;)')
+pause (10)
 
 ## Tables & Graphs: General Information
 
