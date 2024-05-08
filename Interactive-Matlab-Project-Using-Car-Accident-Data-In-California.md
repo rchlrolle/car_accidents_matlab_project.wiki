@@ -14,16 +14,8 @@ disp('Enjoy ;)')
 pause (10)
 
 ```
-disp('You live in the heart of California....')
-pause(2)
-disp("Which is known for it's traffic and potential accidents..")
-pause(2)
-disp("You have a fear of getting into a car crash..")
-pause(2)
-disp('This program will inform you on which factors increase your likeihood of getting into an accident.')
-pause(2)
-disp('Enjoy ;)')
-pause (10)
+![Screenshot 2024-05-07 214149](https://github.com/rchlrolle/car_accidents_matlab_project/assets/155335768/e7c54bf6-e9a2-420b-854d-c5d85ee0105a)
+
 
 ## Tables & Graphs: General Information
 
@@ -85,6 +77,10 @@ disp('     Mode       Mean          Min        Max')
 disp({b,c,d,e})
 pause(5)
 ```
+![Screenshot 2024-05-07 214941](https://github.com/rchlrolle/car_accidents_matlab_project/assets/155335768/1dfb209d-8349-41b3-8e55-129183a1a4de)
+
+
+
 
 ## Continue: Logical Function
 User decides if they want to continue
